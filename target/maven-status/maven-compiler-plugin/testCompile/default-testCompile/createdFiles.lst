@@ -1,0 +1,3 @@
+com\saucesdemo\app\AppTest.class
+com\saucesdemo\app\test_case\LoginwithErrorLogTest.class
+com\saucesdemo\app\test_case\LoginwithLog4jTest.class
