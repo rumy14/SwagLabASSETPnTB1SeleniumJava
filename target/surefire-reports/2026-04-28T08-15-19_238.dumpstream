@@ -1,5 +1,0 @@
-# Created at 2026-04-28T08:15:19.444
-Boot Manifest-JAR contains absolute paths in classpath 'E:\selenium\pntassetb1a\SaucesDemoErrorLog\target\test-classes'
-Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
-'other' has different root
-
