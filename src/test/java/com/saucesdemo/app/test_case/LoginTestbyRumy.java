@@ -47,9 +47,9 @@ public class LoginTestbyRumy extends BaseTest {
 		//Assert.assertTrue(true);
 		driver.quit();
 	}
-	@Test(priority = 1) public void LoginWithStanderdUserCredentials() {driver.quit()}
-	@Test(priority = 1) public void VerifyRedirectionToInventoryPage() {driver.quit()}
-	@Test(priority = 1) public void LoginwithProblemUuser() {driver.quit()}
-	@Test(priority = 1) public void LoginwithPerformanceGlitchUser() {driver.quit()}
-	@Test(priority = 1) public void SessionRemainsActiveAfterPageRefresh() {driver.quit()}
+	//@Test(priority = 1) public void LoginWithStanderdUserCredentials() {driver.quit()}
+	//@Test(priority = 1) public void VerifyRedirectionToInventoryPage() {driver.quit()}
+	//@Test(priority = 1) public void LoginwithProblemUuser() {driver.quit()}
+	//@Test(priority = 1) public void LoginwithPerformanceGlitchUser() {driver.quit()}
+	//@Test(priority = 1) public void SessionRemainsActiveAfterPageRefresh() {driver.quit()}
 }
